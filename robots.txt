@@ -1,0 +1,8 @@
+User-Agent: *
+Allow: /
+Disallow: /welcome
+Disallow: /onboarding
+Disallow: /dashboard
+Disallow: /api/
+
+Sitemap: https://worklads.com/sitemap.xml
